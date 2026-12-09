@@ -1,5 +1,5 @@
 function divisibleBy(numbers, divisor){
-  const newarr=numbers.filter(iteam=>iteam%divisor===0);
+  const newarr=numbers.filter(num=>num%divisor===0);
   return newarr;
 ​
 }
